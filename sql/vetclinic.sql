@@ -131,3 +131,4 @@ FROM pet p
 -- should fail now (species 999 doesn't exist)
 INSERT INTO pet (name, owner_id, species_id) VALUES ('Nemo', 1, 999);
 -- error:
+-- [23000][1452] Cannot add or update a child row: a foreign key constraint fails (`vetclinic`.`pet`, CONSTRAINT `fk_pet_species` FOREIGN KEY (`species_id`) REFERENCES `species` (`species_id`))
